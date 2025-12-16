@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Chat - Login</title>
+
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Digital Chat</div>
+
+    <ul class="nav-links">
+      <li><a href="./index.html">Sign Up</a></li>
+      <li><a href="./login.html" class="active">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- LOGIN WRAPPER -->
+  <div class="auth-wrapper">
+
+    <!-- Preview / left side -->
+    <div class="chat-preview">
+      <h1>Welcome back to <span>Digital Chat</span></h1>
+      <p>Continue chatting with your friends.</p>
+      <i class="fa-solid fa-message chat-icon"></i>
+      <p class="tagline">Enter your email and password to login.</p>
+    </div>
+
+    <!-- Login form box -->
+    <div class="auth-box">
+      <h2>Login</h2>
+
+      <input type="email" id="loginEmail" placeholder="Enter Gmail" />
+      <input type="password" id="loginPassword" placeholder="Enter Password" />
+    
+    <div style="display:flex;flex-direction: column;gap:20px"><a href="#"id="reset" style="text-decoration: none;">forgot password</a> 
+
+      <button id="loginBtn" class="btn btn-login">Login</button>
+        </div>
+      <p id="loginError" class="error-text"></p>
+
+      <!-- Success message -->
+      <p id="loginSuccess" class="success-text" style="display:none;"></p>
+
+      <p class="switch-text">
+        Don't have an account? <a href="./index.html">Create one</a>
+      </p>
+    </div>
+
+  </div>
+
+  <script type="module" src="./login.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Chat - Sign Up</title>
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Digital Chat</div>
+
+    <ul class="nav-links">
+      <li><a href="./index.html" class="active">Sign Up</a></li>
+      <li><a href="./login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <!-- SIGNUP PAGE WRAPPER -->
+  <div class="auth-wrapper">
+
+    <!-- Left side preview -->
+    <div class="chat-preview">
+      <h1>Welcome to <span>Digital Chat</span></h1>
+      <p>Chat with your friends in real-time. Simple, fast, and clean interface.</p>
+      <i class="fa-regular fa-comments chat-icon"></i>
+      <p class="tagline">Start your journey by creating an account.</p>
+    </div>
+
+    <!-- Signup form box -->
+    <div class="auth-box">
+      <h2>Create Account</h2>
+      <input type="text" id="signupName" placeholder="Enter Name" />
+      <input type="email" id="signupEmail" placeholder="Enter Gmail" />
+      <input type="password" id="signupPassword" placeholder="Enter Password" />
+
+      
+      <label class="switch-text" style="text-align:left; margin-bottom:6px;">
+        Profile Photo (optional)
+      </label>
+      <input type="file" id="signupPhoto" accept="image/*" />
+
+      <button id="signupBtn" class="btn btn-signup">Sign Up</button>
+
+      <!-- Error message -->
+      <p id="signupError" class="error-text"></p>
+
+      <!-- Success message (green) -->
+      <p id="signupSuccess" class="success-text" style="display:none;"></p>
+
+      <p class="switch-text">
+        Already have an account? <a href="./login.html">Login here</a>
+      </p>
+    </div>
+  </div>
+  
+  <script type="module" src="./signup.js"></script>
+
+</body>
+</html>

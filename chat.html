@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Chat</title>
+
+  <link rel="stylesheet" href="./style.css" />
+
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+</head>
+
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-logo">Digital Chat</div>
+
+    <ul class="nav-links">
+      <li><a href="./chat.html" class="active">Chat</a></li>
+
+      <!-- Shows current user's Gmail -->
+      <li class="nav-user" id="navUserEmail">Loading...</li>
+
+      <li><a href="#" id="logoutBtn">Logout</a></li>
+    </ul>
+  </nav>
+
+  <!---- MAIN CHAT LAYOUT -->
+  <div class="chat-layout">
+
+    <!-- CONTACTS LIST -->
+    <div class="contacts-pane">
+      <div class="contacts-header">
+        <h3>Chats</h3>
+      </div>
+
+      <div id="contactsList" class="contacts-list"> 
+        <!-- Filled by chat.js -->
+      </div>
+    </div>
+
+    <!-- CHAT SECTION -->
+    <div class="chat-pane">
+
+      <!-- Chat Header (selected user info) -->
+      <div class="chat-header">
+        <div class="chat-header-profile">
+          <div class="avatar" id="chatAvatar">?</div>
+
+          <div>
+            <div class="chat-name" id="chatName">Select a person</div>
+            <div class="chat-status" id="chatStatus"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Messages -->
+      <div id="messages" class="messages"></div>
+
+      <!-- Message form -->
+      <form id="messageForm" class="message-form">
+        
+        <label for="fileInput" class="file-label">
+          <i class="fa-solid fa-paperclip"></i> File
+        </label>
+        
+        <input type="file" id="fileInput" class="file-input"
+               accept="image/*,.pdf,.doc,.docx,.ppt,.pptx,.xls,.xlsx,.txt">
+
+        <input type="text" id="messageInput" placeholder="Type message..." />
+
+        <button type="submit" class="btn btn-send">
+          <i class="fa-solid fa-paper-plane"></i>
+        </button>
+
+      </form>
+    </div>
+
+  </div>
+
+  <script type="module" src="./chat.js"></script>
+
+</body>
+</html>
